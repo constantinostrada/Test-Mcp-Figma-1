@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const counterValueElement = document.getElementById('counter-value');
     const incrementBtn = document.getElementById('increment-btn');
     const decrementBtn = document.getElementById('decrement-btn');
+    const increment100Btn = document.getElementById('increment-100-btn');
 
     let count = 0;
 
@@ -16,6 +17,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     decrementBtn.addEventListener('click', () => {
         count--;
+        updateCounterDisplay();
+    });
+
+    increment100Btn.addEventListener('click', () => {
+        count += 100;
         updateCounterDisplay();
     });
 
