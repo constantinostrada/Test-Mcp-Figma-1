@@ -1,9 +1,83 @@
-/* Basic CSS styling */
 body {
-    font-family: sans-serif;
-    margin: 20px;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0; /* A light background for the page */
 }
 
-h1 {
-    color: navy;
+.counter-container {
+    width: 366px;
+    height: 296px;
+    background-color: #5826FF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px; /* Added a slight border-radius for aesthetics */
+}
+
+.counter-title {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFFFF;
+    text-align: center;
+    margin-bottom: 20px; /* Spacing below title */
+}
+
+.counter-display {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFFFF;
+    text-align: center;
+    width: 99px;
+    height: 29px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent background for display */
+    border-radius: 4px;
+    margin-bottom: 30px; /* Spacing below counter display */
+}
+
+.button-container {
+    display: flex;
+    gap: 20px; /* Space between buttons */
+}
+
+.counter-button {
+    width: 66px;
+    height: 20px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 10px;
+    color: #FFFFFF;
+    text-align: center;
+    border: none;
+    border-radius: 4px; /* Slight border-radius for buttons */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s; /* Smooth transition for hover effects */
+}
+
+.increment {
+    background-color: #FFDB10;
+}
+
+.increment:hover {
+    background-color: #e6c500; /* Slightly darker yellow on hover */
+}
+
+.decrement {
+    background-color: #FF0000;
+}
+
+.decrement:hover {
+    background-color: #cc0000; /* Slightly darker red on hover */
 }
