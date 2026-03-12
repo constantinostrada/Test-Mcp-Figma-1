@@ -1,0 +1,18 @@
+{
+  "name": "Test-Mcp-Figma-1",
+  "version": "1.0.0",
+  "description": "A simple HTML, CSS, and JavaScript project",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^2.0.0"
+  }
+}
